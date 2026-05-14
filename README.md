@@ -1,0 +1,2 @@
+# gokuso
+ gokusogoku
